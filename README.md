@@ -1,6 +1,6 @@
 # SCSSIM
 
-## Paper: [A Novel Image Similarity Metric for Scene Composition Structure](https://arxiv.org/abs/2508.05037)
+## Paper: [A Novel Image Similarity Metric for Scene Composition Structure](https://doi.org/10.1109/ICIPW68931.2025.11386242)
 
 ### Python version
 
